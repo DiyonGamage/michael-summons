@@ -15,6 +15,8 @@ const A={
  mihiranga:{name:"Mihiranga",art:"raziel",angel:"Raziel",title:"Keeper of Secrets",col:"#c49bff",pts:11,
   file:"William-Adolphe Bouguereau (1825-1905) - Song of the Angels (1881).jpg",cap:"William-Adolphe Bouguereau, Song of the Angels, 1881",
   grace:"The one who knows. You notice what everyone else walks past.",charge:"Witness everything. The stories of this night are yours to keep.",omen:"A book falls open. The page says: do not be late."},
+ kavitha:{name:"Kavitha",art:"jophiel",angel:"Jophiel",title:"the Light of Beauty",col:"#ffcf7a",pts:10,
+  grace:"The bright one. Any room looks better once you have walked in.",charge:"Bring the light. No dull face survives near you tonight.",omen:"A sudden ray of sun means your seat is already waiting."},
  binu:{name:"Binu",art:"sariel",angel:"Sariel",title:"Watcher of the Moon",col:"#cfe0ff",pts:13,
   file:"WLA_amart_Angel_1887_Abbott_Handerson_Thayer.jpg",cap:"Abbott Handerson Thayer, Angel, 1887",
   grace:"The quiet watcher. Loyal, steady, and there when it matters.",charge:"Watch over the host until the last one is safely home.",omen:"When the moon follows your ride, you are on the right path."},
@@ -33,7 +35,7 @@ function seal(n,prog){
 const when=P.date?new Date(P.date):null, ok=when&&!isNaN(when);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const wa=t=>`https://wa.me/${(P.whatsapp||"").replace(/\D/g,"")}?text=${encodeURIComponent(t)}`;
-const painting=`<section class="old"><h2>As the old masters saw ${me.angel}</h2><figure><img loading="lazy" alt="${me.cap}" src="${F+encodeURIComponent(me.file)}?width=900"><figcaption>${me.cap}<br>via Wikimedia Commons</figcaption></figure></section>`;
+const painting=!me.file?"":`<section class="old"><h2>As the old masters saw ${me.angel}</h2><figure><img loading="lazy" alt="${me.cap}" src="${F+encodeURIComponent(me.file)}?width=900"><figcaption>${me.cap}<br>via Wikimedia Commons</figcaption></figure></section>`;
 const card=(front,back,cls="")=>`<button class="card ${cls}" aria-pressed="false"><span class="face front">${seal(me.pts||12)}<h3>${front}</h3></span><span class="face back" aria-hidden="true"><h3>${front}</h3><p>${back}</p></span></button>`;
 const later="තව ටිකකින් කියන්නම්";
 const map=/^https:\/\//.test(P.mapLink||"")?`<p style="margin-top:28px"><a class="btn" lang="si" href="${esc(P.mapLink)}" target="_blank" rel="noopener">සිතියම</a></p>`:'';
