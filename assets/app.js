@@ -52,11 +52,13 @@ if(key){
  <section><div class="letter"><p>And it came to pass that the heavens were opened, and a summons went out across the city.</p><p>${me.name}, you are called. ${esc(host)} the Archangel marks another year upon the earth, and will not celebrate it without you.</p><p>Fear not. There will be food.</p><p class="sign">${esc(host)}</p></div></section>
  <section><h2>Turn your three cards</h2><div class="cards">${card("Your grace",me.grace)}${card("Your charge",me.charge)}${card("Your omen",me.omen)}</div></section>
  ${gathering}${painting}
+ <section><h2>The laws of heaven</h2><a class="btn main" href="${root}rules/index.html">📜 Heaven Rules</a></section>
  <section><h2>Answer the call, ${me.name}</h2><a class="btn main" target="_blank" rel="noopener" href="${wa(`${me.name} here. ${me.angel} has answered. I will be there! 🪽`)}">I will be there</a><button class="btn" id="refuse">I cannot descend</button></section>
  <footer>This summons was sealed for ${me.name} alone.</footer>`;
 }else{
  main.innerHTML=`<div class="hero"><img class="angel" src="${root}art/michael.webp" alt="The Archangel Michael with a flaming sword"><h1 class="foil">${esc(host)}</h1><p>Commander of the Host is calling his angels</p></div>
- <section><div class="letter"><p>Each of the chosen holds a seal of their own. Open the link that was sent to you, and your name will be spoken.</p></div></section>${painting}`;
+ <section><div class="letter"><p>Each of the chosen holds a seal of their own. Open the link that was sent to you, and your name will be spoken.</p></div></section>
+ <section><h2>The laws of heaven</h2><a class="btn main" href="${root}rules/index.html">📜 Heaven Rules</a></section>${painting}`;
 }
 main.querySelectorAll(".old img").forEach(i=>i.onerror=()=>i.closest("section").remove());
 main.querySelectorAll(".card").forEach(c=>c.onclick=()=>{const on=c.getAttribute("aria-pressed")!=="true";c.setAttribute("aria-pressed",on);c.querySelector(".front").setAttribute("aria-hidden",on);c.querySelector(".back").setAttribute("aria-hidden",!on);if(on)chime()});

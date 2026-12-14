@@ -9,4 +9,5 @@ PUT IT ONLINE (free)
    https://YOUR-SITE.netlify.app/mihiranga   (Raziel)
    https://YOUR-SITE.netlify.app/binu        (Sariel)
    https://YOUR-SITE.netlify.app/kavitha     (Jophiel)
+   https://YOUR-SITE.netlify.app/rules       (rules movie, send to everyone)
 The main address is your own Michael page.
